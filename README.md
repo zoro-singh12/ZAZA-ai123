@@ -23,15 +23,6 @@ While most of my core contributions reside in **private NEURA repositories** for
 - **Neural Interfacing:** Researching non-invasive signal processing for BCI prototypes.
 - **Computational Mathematics:** Leveraging symbolic engines to solve Olympiad-level logic and deep proofing to explore solutions for the Riemann Hypothesis and P vs NP.
 
----
-
-## 🏆 Achievements
-
-### Academic Excellence
-- **Math Olympiad Medalist** – Multiple medals across prestigious Olympiad competitions
-- Deep expertise in combinatorics, number theory, and advanced proof techniques
-- **GEMS GENIUS SCHOLAR** – Won close to $20,000 in scholarships to the top schools in the region.
-- **LOTS OF INNOVATION COMPETITIONS AND HACKATHONS**
 
 ---
 
